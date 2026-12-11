@@ -32,6 +32,11 @@ The twist lands in one read: the tabs are not lost work, they are
 fallen heroes, and the charger gets a deathbed confession of love.
 At 76 characters it is short and sharp, with no setup the punchline
 does not pay off.
+
+Revision note: after the first local gate review, ``check()`` was
+tightened twice - first to require the charger and the tabs by name,
+then documented here - so the shipped line can never drift into a
+generic dying-battery joke that loses the laptop voice.
 """
 
 import os
