@@ -65,6 +65,11 @@ def check(text: str) -> str:
         raise ValueError("entry must use plain ASCII punctuation only")
     if "1%" not in text:
         raise ValueError("entry must name the dying 1% battery")
+    # Revision after local gate review: the laptop voice must stay
+    # concrete, so require both the charger it addresses and the
+    # browser tabs it mourns, not just the battery level.
+    if "charger" not in text.lower() or "tabs" not in text.lower():
+        raise ValueError("entry must name the charger and the tabs")
     if any(f" {mark}" in text for mark in ".,!?;:"):
         raise ValueError("entry must not have a space before punctuation")
     if text[-1] not in ".!?":
